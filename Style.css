@@ -1,0 +1,33 @@
+header{
+    background-color: #9DD96C;
+    text-align: center; 
+    display:block;
+    color:#183501;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 16px;
+    text-decoration: underline;
+    height:100px;
+}
+#main{
+    color:#71bb35;
+}
+body{
+    background-color: #E6E1C3;
+    text-align:center;
+    display:inline-block;
+}
+p{
+    margin-bottom: 15px;                        /* Space between paragraphs */
+  text-align: justify;
+}
+nav{
+    background-color:#72b33d;
+    display:inline;
+}
+footer{
+    background-color: #acbd9d;
+ text-align: center;
+ display: block;
+ font-size:20px;
+}
+    
